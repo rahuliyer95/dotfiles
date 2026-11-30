@@ -171,19 +171,6 @@ if command -v herdr > /dev/null; then
   herdr plugin update --yes
 fi
 
-# hunk
-if command -v hunk > /dev/null; then
-  echo ""
-  echo -ne "\e[32m"
-  echo -e "╭────────╮"
-  echo -e "│  hunk  │"
-  echo -e "╰────────╯"
-  echo -ne "\e[0m"
-  echo ""
-  hunk extension update
-fi
-
-
 # Regenerate completion scripts
 # 1Password
 if command -v op > /dev/null; then
