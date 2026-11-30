@@ -189,3 +189,5 @@ fi
 if command -v op > /dev/null; then
   op completion zsh > "$(realpath "$HOME/.zsh.d/_op")"
 fi
+
+[ -f "$HOME/.rc.d/.local.update.sh" ] && "$HOME/.rc.d/.local.update.sh"
