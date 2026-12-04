@@ -22,30 +22,60 @@ customCommands:
       if [ "$branch" = "$(git branch --show-current)" ]; then hunk diff "$base"; else hunk diff "$base" "$branch"; fi
     output: terminal
 # copied from https://github.com/folke/tokyonight.nvim/blob/5da1b76e64daf4c5d410f06bcb6b9cb640da7dfd/extras/lazygit/tokyonight_storm.yml
+# gui:
+#   nerdFontsVersion: "3"
+#   theme:
+#     activeBorderColor:
+#       - "#ff9e64"
+#       - "bold"
+#     inactiveBorderColor:
+#       - "#29a4bd"
+#     searchingActiveBorderColor:
+#       - "#ff9e64"
+#       - "bold"
+#     optionsTextColor:
+#       - "#7aa2f7"
+#     selectedLineBgColor:
+#       - "#2e3c64"
+#     cherryPickedCommitFgColor:
+#       - "#7aa2f7"
+#     cherryPickedCommitBgColor:
+#       - "#bb9af7"
+#     markedBaseCommitFgColor:
+#       - "#7aa2f7"
+#     markedBaseCommitBgColor:
+#       - "#e0af68"
+#     unstagedChangesColor:
+#       - "#db4b4b"
+#     defaultFgColor:
+#       - "#c0caf5"
+# merino dark theme (from Rex)
 gui:
   nerdFontsVersion: "3"
   theme:
     activeBorderColor:
-      - "#ff9e64"
+      - "#2f81f7"
       - "bold"
     inactiveBorderColor:
-      - "#29a4bd"
+      - "#6e7681"
     searchingActiveBorderColor:
-      - "#ff9e64"
+      - "#2f81f7"
       - "bold"
     optionsTextColor:
-      - "#7aa2f7"
+      - "#58a6ff"
     selectedLineBgColor:
-      - "#2e3c64"
+      - "#2e3135"
+    inactiveViewSelectedLineBgColor:
+      - "#1d2127"
     cherryPickedCommitFgColor:
-      - "#7aa2f7"
+      - "#58a6ff"
     cherryPickedCommitBgColor:
-      - "#bb9af7"
+      - "#bc8cff"
     markedBaseCommitFgColor:
-      - "#7aa2f7"
+      - "#58a6ff"
     markedBaseCommitBgColor:
-      - "#e0af68"
+      - "#d29922"
     unstagedChangesColor:
-      - "#db4b4b"
+      - "#ff7b72"
     defaultFgColor:
-      - "#c0caf5"
+      - "#e6edf3"

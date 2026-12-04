@@ -19,7 +19,18 @@ type = "plugin_action"
 command = "herdr-lazygit.open-tab"
 
 [theme]
-name = "tokyo-night"
+# name = "tokyo-night"
+name = "terminal"
+
+[theme.custom]
+sidebar_bg = "#131519"
+active_row_bg = "#2e3135"
+selection_bg = "#2e3135"
+panel_bg = "#0d1117"
+text = "#e6edf3"
+accent = "#2f81f7"
+red = "#ff7b72"
+green = "#3fb950"
 
 [ui]
 agent_panel_sort = "spaces"

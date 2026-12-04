@@ -84,24 +84,40 @@ zstyle ':plugin:ez-compinit' 'use-cache' 'yes'
 # zsh-autosuggestions
 export ZSH_AUTOSUGGEST_USE_ASYNC=true
 export ZSH_AUTOSUGGEST_STRATEGY=(history match_prev_cmd completion)
-export ZSH_AUTOSUGGEST_HIGHLIGHT_STYLE='fg=60'
+# export ZSH_AUTOSUGGEST_HIGHLIGHT_STYLE='fg=60'
+export ZSH_AUTOSUGGEST_HIGHLIGHT_STYLE='fg=#6e7681'
 bindkey 'TAB' autosuggest-fetch
 bindkey '^@' autosuggest-accept
 
 # zsh-syntax-highlighting (tokyonight storm palette)
-export ZSH_HIGHLIGHT_STYLES[comment]='fg=#565f89'
-export ZSH_HIGHLIGHT_STYLES[alias]='fg=#9ece6a'
-export ZSH_HIGHLIGHT_STYLES[builtin]='fg=#9ece6a'
-export ZSH_HIGHLIGHT_STYLES[function]='fg=#9ece6a'
-export ZSH_HIGHLIGHT_STYLES[command]='fg=#9ece6a'
-export ZSH_HIGHLIGHT_STYLES[path]='fg=#bb9af7'
-export ZSH_HIGHLIGHT_STYLES[single-quoted-argument]='fg=#e0af68'
-export ZSH_HIGHLIGHT_STYLES[double-quoted-argument]='fg=#e0af68'
-export ZSH_HIGHLIGHT_STYLES[dollar-quoted-argument]='fg=#e0af68'
-export ZSH_HIGHLIGHT_STYLES[unknown-token]='fg=#f7768e,bold'
-export ZSH_HIGHLIGHT_STYLES[reserved-word]='fg=#bb9af7'
-export ZSH_HIGHLIGHT_STYLES[single-hyphen-option]='fg=#7dcfff'
-export ZSH_HIGHLIGHT_STYLES[double-hyphen-option]='fg=#7dcfff'
+# export ZSH_HIGHLIGHT_STYLES[comment]='fg=#565f89'
+# export ZSH_HIGHLIGHT_STYLES[alias]='fg=#9ece6a'
+# export ZSH_HIGHLIGHT_STYLES[builtin]='fg=#9ece6a'
+# export ZSH_HIGHLIGHT_STYLES[function]='fg=#9ece6a'
+# export ZSH_HIGHLIGHT_STYLES[command]='fg=#9ece6a'
+# export ZSH_HIGHLIGHT_STYLES[path]='fg=#bb9af7'
+# export ZSH_HIGHLIGHT_STYLES[single-quoted-argument]='fg=#e0af68'
+# export ZSH_HIGHLIGHT_STYLES[double-quoted-argument]='fg=#e0af68'
+# export ZSH_HIGHLIGHT_STYLES[dollar-quoted-argument]='fg=#e0af68'
+# export ZSH_HIGHLIGHT_STYLES[unknown-token]='fg=#f7768e,bold'
+# export ZSH_HIGHLIGHT_STYLES[reserved-word]='fg=#bb9af7'
+# export ZSH_HIGHLIGHT_STYLES[single-hyphen-option]='fg=#7dcfff'
+# export ZSH_HIGHLIGHT_STYLES[double-hyphen-option]='fg=#7dcfff'
+
+# zsh-syntax-highlighting (merino dark palette)
+export ZSH_HIGHLIGHT_STYLES[comment]='fg=#6e7681'
+export ZSH_HIGHLIGHT_STYLES[alias]='fg=#3fb950'
+export ZSH_HIGHLIGHT_STYLES[builtin]='fg=#3fb950'
+export ZSH_HIGHLIGHT_STYLES[function]='fg=#3fb950'
+export ZSH_HIGHLIGHT_STYLES[command]='fg=#3fb950'
+export ZSH_HIGHLIGHT_STYLES[path]='fg=#bc8cff'
+export ZSH_HIGHLIGHT_STYLES[single-quoted-argument]='fg=#3fb950'
+export ZSH_HIGHLIGHT_STYLES[double-quoted-argument]='fg=#3fb950'
+export ZSH_HIGHLIGHT_STYLES[dollar-quoted-argument]='fg=#3fb950'
+export ZSH_HIGHLIGHT_STYLES[unknown-token]='fg=#ff7b72,bold'
+export ZSH_HIGHLIGHT_STYLES[reserved-word]='fg=#bc8cff'
+export ZSH_HIGHLIGHT_STYLES[single-hyphen-option]='fg=#79c0ff'
+export ZSH_HIGHLIGHT_STYLES[double-hyphen-option]='fg=#79c0ff'
 export ZSH_HIGHLIGHT_HIGHLIGHTERS=(main brackets pattern regexp cursor root line)
 
 autoload edit-command-line

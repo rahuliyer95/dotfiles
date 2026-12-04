@@ -199,3 +199,6 @@ require("lazy").setup({
     border = "rounded",
   },
 })
+
+-- vim.cmd.colorscheme("tokyonight")
+vim.cmd.colorscheme("merino")
