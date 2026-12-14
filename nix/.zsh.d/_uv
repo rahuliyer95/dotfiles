@@ -5284,6 +5284,9 @@ _arguments "${_arguments_options[@]}" : \
 '--trusted-publishing=[Configure trusted publishing]:TRUSTED_PUBLISHING:((automatic\:"Attempt trusted publishing when we'\''re in a supported environment, continue if that fails"
 always\:""
 never\:""))' \
+'--attestations=[Control when to generate PEP 740 publish attestations]:ATTESTATIONS:((automatic\:"Sign when using trusted publishing on PyPI or TestPyPI"
+always\:"Require signing, including on other indexes. Fails without trusted publishing"
+never\:"Do not generate attestations. Matching attestation files are still uploaded"))' \
 '--keyring-provider=[Attempt to use \`keyring\` for authentication for remote requirements files]:KEYRING_PROVIDER:((disabled\:"Do not use keyring for credential lookup"
 subprocess\:"Use the \`keyring\` command for credential lookup"))' \
 '--publish-url=[The URL of the upload endpoint (not the index URL)]:PUBLISH_URL:_default' \
@@ -5307,7 +5310,7 @@ never\:"Disables colored output"))' \
 '--offline[]' \
 '--skip-existing[]' \
 '--dry-run[Perform a dry run without uploading files]' \
-'--no-attestations[Do not upload attestations for the published files]' \
+'--no-attestations[Do not generate or upload attestations, including existing attestation files]' \
 '-n[Avoid reading from or writing to the cache, instead using a temporary directory for the duration of the operation]' \
 '--no-cache[Avoid reading from or writing to the cache, instead using a temporary directory for the duration of the operation]' \
 '--managed-python[Require use of uv-managed Python versions \[env\: UV_MANAGED_PYTHON=\]]' \
