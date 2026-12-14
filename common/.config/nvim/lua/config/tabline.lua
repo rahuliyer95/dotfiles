@@ -82,9 +82,16 @@ vim.api.nvim_create_autocmd(
   "ColorScheme",
   { callback = set_hl, desc = "Recreate tabline highlight" }
 )
-vim.api.nvim_create_autocmd({ "DiagnosticChanged", "BufModifiedSet" }, {
+vim.api.nvim_create_autocmd("DiagnosticChanged", {
   command = "redrawtabline",
-  desc = "Refresh tabline diagnostics and modified marker",
+  desc = "Refresh tabline diagnostics",
+})
+vim.api.nvim_create_autocmd({ "BufAdd", "BufDelete", "BufWipeout" }, {
+  -- these fire before the buffer list is updated, so redraw on the next tick
+  callback = vim.schedule_wrap(function()
+    vim.cmd.redrawtabline()
+  end),
+  desc = "Refresh tabline on buffer list changes",
 })
 vim.api.nvim_create_autocmd("User", {
   pattern = "GitSignsUpdate",
