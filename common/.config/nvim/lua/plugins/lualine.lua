@@ -57,6 +57,11 @@ require("lualine").setup({
         end,
         color = { fg = "white", gui = "bold" },
       },
+      {
+        require("noice").api.status.mode.get,
+        cond = require("noice").api.status.mode.has,
+        color = { fg = "red", gui = "bold" },
+      },
       "filetype",
     },
     lualine_y = { indent_info },
