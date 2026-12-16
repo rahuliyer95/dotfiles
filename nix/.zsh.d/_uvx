@@ -180,6 +180,7 @@ always\:"Enables colored output regardless of the detected environment"
 never\:"Disables colored output"))' \
 '*--allow-insecure-host=[Allow insecure connections to a host]:ALLOW_INSECURE_HOST:_urls' \
 '*--preview-features=[Enable experimental preview features]:PREVIEW_FEATURES:_default' \
+'--variants-target=[Read the target'\''s supported wheel variant properties from a TOML file]:FILE:_files' \
 '--directory=[Change to the given directory prior to running the command]:DIRECTORY:_files -/' \
 '--project=[Discover a project in the given directory]:PROJECT:_files -/' \
 '--config-file=[The path to a \`uv.toml\` file to use for configuration]:CONFIG_FILE:_files' \
