@@ -85,6 +85,9 @@ keybind = super+alt+h=text:\x1b[32;6uh
 keybind = super+alt+j=text:\x1b[32;6uj
 keybind = super+alt+k=text:\x1b[32;6uk
 keybind = super+alt+l=text:\x1b[32;6ul
+# Next/previous herdr tab (overrides ghostty's native ctrl+tab; tab is 9 in CSI u)
+keybind = ctrl+tab=text:\x1b[9;5u
+keybind = ctrl+shift+tab=text:\x1b[9;6u
 # Native ghostty escape hatches (bypass herdr): new tab, split right, split down
 keybind = cmd+ctrl+t=new_tab
 keybind = cmd+ctrl+d=new_split:right
