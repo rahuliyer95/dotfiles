@@ -1,12 +1,20 @@
 local ensureInstalled = {
+  "bash",
+  "git_config",
+  "git_rebase",
   "json",
   "lua",
   "markdown",
+  "markdown_inline",
   "python",
   "regex",
+  "ssh_config",
+  "toml",
   "vim",
   "vimdoc",
+  "xml",
   "yaml",
+  "zsh",
 }
 local alreadyInstalled = require("nvim-treesitter.config").get_installed()
 require("nvim-treesitter").install(vim
