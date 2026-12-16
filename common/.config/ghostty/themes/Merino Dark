@@ -1,5 +1,3 @@
-# from Rex (Merino Dark)
-
 palette = 0=#484f58
 palette = 1=#ff7b72
 palette = 2=#3fb950
@@ -19,6 +17,6 @@ palette = 15=#ffffff
 background = #0d1117
 foreground = #e6edf3
 cursor-color = #2f81f7
-cursor-text = #0d1117
+cursor-text = #eff8ff
 selection-background = #e6edf3
 selection-foreground = #0d1117

@@ -1,14 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
 <dict>
 	<key>author</key>
-	<string>Merino Dark (from Rex)</string>
+	<string>Rahul Iyer</string>
 	<key>colorSpaceName</key>
 	<string>sRGB</string>
 	<key>name</key>
 	<string>Merino Dark</string>
 	<key>semanticClass</key>
-	<string>enki.theme.merino-dark</string>
+	<string>theme.merino_dark</string>
 	<key>settings</key>
 	<array>
 		<dict>
@@ -92,19 +93,19 @@
 				<string>#e3b341</string>
 			</dict>
 		</dict>
-    <dict>
-      <key>name</key>
-      <string>String, Symbols, Markup Heading</string>
-      <key>scope</key>
-      <string>meta.property.lua,string.unquoted.key.lua,support.other.metaproperty.lua,support.other.metaproperty.lua,constant.other.symbol, constant.other.key, markup.heading, meta.attribute-selector</string>
-      <key>settings</key>
-      <dict>
-        <key>fontStyle</key>
-        <string></string>
-        <key>foreground</key>
-        <string>#56d4dd</string>
-      </dict>
-    </dict>
+		<dict>
+			<key>name</key>
+			<string>String, Symbols, Markup Heading</string>
+			<key>scope</key>
+			<string>meta.property.lua, string.unquoted.key.lua, support.other.metaproperty.lua, support.other.metaproperty.lua, constant.other.symbol, constant.other.key, markup.heading, meta.attribute-selector</string>
+			<key>settings</key>
+			<dict>
+				<key>fontStyle</key>
+				<string></string>
+				<key>foreground</key>
+				<string>#56d4dd</string>
+			</dict>
+		</dict>
 		<dict>
 			<key>name</key>
 			<string>String</string>
@@ -136,10 +137,10 @@
 			<string>markup.info</string>
 			<key>settings</key>
 			<dict>
+				<key>background</key>
+				<string>#14291f</string>
 				<key>foreground</key>
 				<string>#39c5cf</string>
-				<key>background</key>
-				<string>#162822</string>
 			</dict>
 		</dict>
 		<dict>
@@ -149,10 +150,10 @@
 			<string>markup.warning</string>
 			<key>settings</key>
 			<dict>
-				<key>foreground</key>
-				<string>#d29922</string>
 				<key>background</key>
 				<string>#1d2127</string>
+				<key>foreground</key>
+				<string>#d29922</string>
 			</dict>
 		</dict>
 		<dict>
@@ -162,10 +163,10 @@
 			<string>markup.error</string>
 			<key>settings</key>
 			<dict>
+				<key>background</key>
+				<string>#2f2024</string>
 				<key>foreground</key>
 				<string>#ff7b72</string>
-				<key>background</key>
-				<string>#2e2125</string>
 			</dict>
 		</dict>
 		<dict>
@@ -1171,7 +1172,7 @@
 				<key>fontStyle</key>
 				<string>bold</string>
 				<key>foreground</key>
-				<string>#82878c</string>
+				<string>#6e7681</string>
 			</dict>
 		</dict>
 		<dict>
@@ -1371,6 +1372,6 @@
 		</dict>
 	</array>
 	<key>uuid</key>
-	<string>06f855e3-9fb7-4fb1-b790-aef06065f34e</string>
+	<string>42569c17-913a-5d4d-a1c1-bd6730804ead</string>
 </dict>
 </plist>

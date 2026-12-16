@@ -1,4 +1,4 @@
--- Merino Dark, extracted from Rex (Rex.app themes.json). Run with `:colorscheme merino`.
+-- Merino Dark, generated from Rex. Save as colors/merino.lua, then `:colorscheme merino`.
 -- Backgrounds are left unset on Normal/Float groups so the terminal's transparency shows through.
 vim.cmd.highlight("clear")
 if vim.fn.exists("syntax_on") == 1 then
@@ -19,6 +19,11 @@ local c = {
   fg_dark = "#b1bac4",
   comment = "#6e7681",
   accent = "#2f81f7",
+  sel_bg = "#e6edf3",
+  sel_fg = "#0d1117",
+  cursor_line = "#1d2127",
+  pmenu_sel = "#1b3e71",
+  search_bg = "#483a1a",
   blue = "#58a6ff",
   blue_light = "#79c0ff",
   cyan = "#39c5cf",
@@ -28,10 +33,10 @@ local c = {
   red = "#ff7b72",
   purple = "#bc8cff",
   purple_light = "#d2a8ff",
-  diff_add = "#162822",
-  diff_change = "#182536",
-  diff_delete = "#2e2125",
-  diff_text = "#1f3f66",
+  diff_add = "#14291f",
+  diff_change = "#0f1824",
+  diff_delete = "#2f2024",
+  diff_text = "#1b3e71",
 }
 
 ---Set every highlight group in the table via `nvim_set_hl`.
@@ -53,7 +58,7 @@ hl({
   lCursor = { link = "Cursor" },
   CursorIM = { link = "Cursor" },
   TermCursor = { link = "Cursor" },
-  CursorLine = { bg = "#1d2127" },
+  CursorLine = { bg = c.cursor_line },
   CursorColumn = { bg = c.bg_hl },
   ColorColumn = { bg = c.bg_hl },
   CursorLineNr = { fg = c.fg_dark, bold = true },
@@ -71,14 +76,14 @@ hl({
   WinBar = { fg = c.fg_dark },
   WinBarNC = { fg = c.comment },
   Pmenu = { fg = c.fg, bg = c.bg_hl },
-  PmenuSel = { bg = "#1b3e71" },
+  PmenuSel = { bg = c.pmenu_sel },
   PmenuSbar = { bg = c.bg_sel },
   PmenuThumb = { bg = c.border_strong },
-  Visual = { fg = c.bg, bg = c.fg }, -- inverted block, matches Rex's terminal selection
+  Visual = { fg = c.sel_fg, bg = c.sel_bg }, -- inverted block, matches Rex's terminal selection
   -- Snacks pickers link their selected row to Visual, which would be an unreadable white bar
   SnacksPickerListCursorLine = { bg = c.bg_sel },
   VisualNOS = { link = "Visual" },
-  Search = { fg = c.fg, bg = "#4d3a0f" },
+  Search = { fg = c.fg, bg = c.search_bg },
   IncSearch = { fg = c.bg, bg = c.yellow_light },
   CurSearch = { link = "IncSearch" },
   Substitute = { fg = c.bg, bg = c.red },
@@ -242,20 +247,20 @@ hl({
   ExtraWhitespace = { bg = c.diff_delete },
 })
 
--- Terminal ANSI palette (matches Rex's ANSI 0-15) for :terminal buffers
+-- Terminal ANSI palette (Rex ANSI 0-15) for :terminal buffers
 vim.g.terminal_color_0 = "#484f58"
-vim.g.terminal_color_1 = c.red
-vim.g.terminal_color_2 = c.green
-vim.g.terminal_color_3 = c.yellow
-vim.g.terminal_color_4 = c.blue
-vim.g.terminal_color_5 = c.purple
-vim.g.terminal_color_6 = c.cyan
-vim.g.terminal_color_7 = c.fg_dark
-vim.g.terminal_color_8 = c.comment
+vim.g.terminal_color_1 = "#ff7b72"
+vim.g.terminal_color_2 = "#3fb950"
+vim.g.terminal_color_3 = "#d29922"
+vim.g.terminal_color_4 = "#58a6ff"
+vim.g.terminal_color_5 = "#bc8cff"
+vim.g.terminal_color_6 = "#39c5cf"
+vim.g.terminal_color_7 = "#b1bac4"
+vim.g.terminal_color_8 = "#6e7681"
 vim.g.terminal_color_9 = "#ffa198"
 vim.g.terminal_color_10 = "#56d364"
-vim.g.terminal_color_11 = c.yellow_light
-vim.g.terminal_color_12 = c.blue_light
-vim.g.terminal_color_13 = c.purple_light
+vim.g.terminal_color_11 = "#e3b341"
+vim.g.terminal_color_12 = "#79c0ff"
+vim.g.terminal_color_13 = "#d2a8ff"
 vim.g.terminal_color_14 = "#56d4dd"
 vim.g.terminal_color_15 = "#ffffff"
