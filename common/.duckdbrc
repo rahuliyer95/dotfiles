@@ -1,0 +1,54 @@
+-- Merino Dark (from Rex), ANSI 0-15 names so the terminal theme supplies the colors
+
+-- Syntax
+.highlight_colors keyword magenta
+.highlight_colors numeric_constant brightyellow
+.highlight_colors string_constant green
+.highlight_colors comment gray
+.highlight_colors bracket brightblue
+
+-- Errors
+.highlight_colors error red
+.highlight_colors error_emphasis brightred
+.highlight_colors error_suggestion brightblue
+
+-- Identifiers
+.highlight_colors database_name brightblue
+.highlight_colors schema_name brightblue
+.highlight_colors table_name blue
+.highlight_colors column_name brightblue
+.highlight_colors column_type brightblue
+
+-- Values
+.highlight_colors numeric_value brightyellow
+.highlight_colors string_value green
+.highlight_colors temporal_value brightblue
+.highlight_colors null_value gray
+
+-- UI
+.highlight_colors prompt blue
+.highlight_colors continuation gray
+.highlight_colors continuation_selected blue
+.highlight_colors line_indicator gray
+.highlight_colors footer gray
+.highlight_colors startup_text blue
+.highlight_colors startup_version green
+.highlight_colors primary_key_column brightyellow
+.highlight_colors table_layout blue
+.highlight_colors view_layout magenta
+
+-- Suggestions
+.highlight_colors suggestion_catalog_name brightblue
+.highlight_colors suggestion_schema_name brightblue
+.highlight_colors suggestion_table_name blue
+.highlight_colors suggestion_column_name brightblue
+.highlight_colors suggestion_file_name green
+.highlight_colors suggestion_directory_name blue
+.highlight_colors suggestion_function_name blue
+.highlight_colors suggestion_setting_name brightyellow
+
+-- Logs
+.highlight_colors log_trace gray
+.highlight_colors log_debug blue
+.highlight_colors log_info green
+.highlight_colors log_warning yellow
