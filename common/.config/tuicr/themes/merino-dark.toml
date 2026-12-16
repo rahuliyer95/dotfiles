@@ -1,0 +1,52 @@
+# Merino Dark
+
+panel_bg = "#0d1117"
+bg_highlight = "#2e3135"
+fg_primary = "#e6edf3"
+fg_secondary = "#b1bac4"
+fg_dim = "#6e7681"
+
+diff_add = "#3fb950"
+diff_add_bg = "#14291f"
+diff_del = "#ff7b72"
+diff_del_bg = "#2f2024"
+diff_context = "#e6edf3"
+diff_hunk_header = "#58a6ff"
+expanded_context_fg = "#6e7681"
+
+syntax_add_bg = "#14291f"
+syntax_del_bg = "#2f2024"
+syntax_theme = "../../bat/themes/merino_dark.tmTheme"
+
+file_added = "#3fb950"
+file_modified = "#e3b341"
+file_deleted = "#ff7b72"
+file_renamed = "#bc8cff"
+
+reviewed = "#3fb950"
+pending = "#e3b341"
+
+comment_note = "#58a6ff"
+comment_suggestion = "#39c5cf"
+comment_issue = "#ff7b72"
+comment_praise = "#3fb950"
+
+border_focused = "#2f81f7"
+border_unfocused = "#424549"
+status_bar_bg = "#161a20"
+cursor_color = "#e3b341"
+cursor_line_bg = "#1d2127"
+branch_name = "#bc8cff"
+help_indicator = "#6e7681"
+
+message_info_fg = "#0d1117"
+message_info_bg = "#58a6ff"
+message_warning_fg = "#0d1117"
+message_warning_bg = "#e3b341"
+message_error_fg = "#0d1117"
+message_error_bg = "#ff7b72"
+update_badge_fg = "#0d1117"
+update_badge_bg = "#e3b341"
+
+mode_fg = "#0d1117"
+mode_bg = "#2f81f7"
