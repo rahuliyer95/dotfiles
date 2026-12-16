@@ -1,0 +1,347 @@
+{
+    "$schema": "https://lnav.org/schemas/config-v1.schema.json",
+    "ui": {
+        "theme-defs": {
+            "merino_dark": {
+                "vars": {
+                    "black": "#484f58",
+                    "red": "#ff7b72",
+                    "green": "#3fb950",
+                    "yellow": "#d29922",
+                    "blue": "#58a6ff",
+                    "magenta": "#bc8cff",
+                    "cyan": "#39c5cf",
+                    "white": "#b1bac4",
+                    "orange": "#e3b341",
+                    "semantic_highlight_color": "semantic()"
+                },
+                "styles": {
+                    "identifier": {
+                        "color": "semantic()"
+                    },
+                    "text": {
+                        "color": "#e6edf3",
+                        "background-color": "#0d1117"
+                    },
+                    "selected-text": {
+                        "background-color": "#2e3135"
+                    },
+                    "fuzzy-match": {
+                        "color": "#e3b341",
+                        "underline": true,
+                        "bold": true
+                    },
+                    "alt-text": {
+                        "background-color": "#161a20"
+                    },
+                    "ok": {
+                        "color": "#3fb950",
+                        "bold": true
+                    },
+                    "info": {
+                        "color": "#58a6ff",
+                        "bold": true
+                    },
+                    "error": {
+                        "color": "#ff7b72",
+                        "bold": true
+                    },
+                    "warning": {
+                        "color": "#d29922",
+                        "bold": true
+                    },
+                    "hidden": {
+                        "color": "#d29922",
+                        "bold": true
+                    },
+                    "cursor-line": {
+                        "color": "#e6edf3",
+                        "background-color": "#1d2127",
+                        "bold": true
+                    },
+                    "disabled-cursor-line": {
+                        "color": "#6e7681",
+                        "background-color": "#1d2127"
+                    },
+                    "adjusted-time": {
+                        "color": "#bc8cff"
+                    },
+                    "skewed-time": {
+                        "color": "#d29922"
+                    },
+                    "offset-time": {
+                        "color": "#39c5cf"
+                    },
+                    "time-column": {
+                        "background-color": "#161a20"
+                    },
+                    "file-offset": {
+                        "color": "#6e7681"
+                    },
+                    "invalid-msg": {
+                        "color": "#d29922"
+                    },
+                    "focused": {
+                        "color": "#0d1117",
+                        "background-color": "#58a6ff"
+                    },
+                    "disabled-focused": {
+                        "color": "#6e7681",
+                        "background-color": "#1d2127"
+                    },
+                    "popup": {
+                        "color": "#e6edf3",
+                        "background-color": "#161a20"
+                    },
+                    "popup-border": {
+                        "color": "#2f81f7",
+                        "background-color": "#161a20"
+                    },
+                    "scrollbar": {
+                        "color": "#0d1117",
+                        "background-color": "#6e7681"
+                    },
+                    "timeline-bar": {
+                        "background-color": "#bc8cff"
+                    },
+                    "h1": {
+                        "color": "#58a6ff",
+                        "bold": true
+                    },
+                    "h2": {
+                        "color": "#58a6ff",
+                        "underline": true
+                    },
+                    "h3": {
+                        "color": "#58a6ff"
+                    },
+                    "h4": {
+                        "underline": true
+                    },
+                    "h5": {
+                        "italic": true
+                    },
+                    "h6": {
+                        "italic": true
+                    },
+                    "hr": {
+                        "color": "#424549"
+                    },
+                    "hyperlink": {
+                        "color": "#79c0ff",
+                        "underline": true
+                    },
+                    "list-glyph": {
+                        "color": "#58a6ff"
+                    },
+                    "breadcrumb": {
+                        "color": "#e3b341",
+                        "bold": true
+                    },
+                    "table-border": {
+                        "color": "#424549"
+                    },
+                    "table-header": {
+                        "bold": true
+                    },
+                    "quote-border": {
+                        "color": "#6e7681",
+                        "background-color": "#161a20"
+                    },
+                    "quoted-text": {
+                        "background-color": "#161a20"
+                    },
+                    "footnote-border": {
+                        "color": "#58a6ff",
+                        "background-color": "#161a20"
+                    },
+                    "footnote-text": {
+                        "color": "#e6edf3",
+                        "background-color": "#161a20"
+                    },
+                    "snippet-border": {
+                        "color": "#39c5cf"
+                    },
+                    "indent-guide": {
+                        "color": "#424549"
+                    }
+                },
+                "syntax-styles": {
+                    "inline-code": {
+                        "color": "#3fb950",
+                        "background-color": "#161a20"
+                    },
+                    "quoted-code": {
+                        "color": "#e6edf3",
+                        "background-color": "#161a20"
+                    },
+                    "code-border": {
+                        "color": "#424549",
+                        "background-color": "#161a20"
+                    },
+                    "object-key": {
+                        "color": "semantic()"
+                    },
+                    "keyword": {
+                        "color": "#bc8cff",
+                        "bold": true
+                    },
+                    "string": {
+                        "color": "#3fb950",
+                        "bold": true
+                    },
+                    "comment": {
+                        "color": "#6e7681"
+                    },
+                    "doc-directive": {
+                        "color": "#39c5cf"
+                    },
+                    "variable": {
+                        "color": "#79c0ff"
+                    },
+                    "symbol": {
+                        "color": "#79c0ff"
+                    },
+                    "re-special": {
+                        "color": "#39c5cf"
+                    },
+                    "re-repeat": {
+                        "color": "#d29922"
+                    },
+                    "diff-delete": {
+                        "color": "#ff7b72"
+                    },
+                    "diff-add": {
+                        "color": "#3fb950"
+                    },
+                    "diff-section": {
+                        "color": "#6e7681"
+                    },
+                    "spectrogram-low": {
+                        "color": "#0d1117",
+                        "background-color": "#3fb950",
+                        "bold": true
+                    },
+                    "spectrogram-medium": {
+                        "color": "#0d1117",
+                        "background-color": "#d29922",
+                        "bold": true
+                    },
+                    "spectrogram-high": {
+                        "color": "#0d1117",
+                        "background-color": "#ff7b72",
+                        "bold": true
+                    },
+                    "file": {
+                        "color": "#58a6ff"
+                    },
+                    "null": {
+                        "color": "#6e7681"
+                    },
+                    "ascii-control": {
+                        "color": "#3fb950"
+                    },
+                    "non-ascii": {
+                        "color": "#d29922"
+                    },
+                    "number": {
+                        "color": "#e3b341",
+                        "bold": true
+                    },
+                    "function": {
+                        "color": "#58a6ff"
+                    },
+                    "separators-references-accessors": {
+                        "color": "#79c0ff"
+                    },
+                    "type": {
+                        "color": "#79c0ff"
+                    }
+                },
+                "status-styles": {
+                    "disabled-title": {
+                        "color": "#58a6ff",
+                        "background-color": "#1d2127",
+                        "bold": true
+                    },
+                    "title": {
+                        "color": "#0d1117",
+                        "background-color": "#58a6ff",
+                        "bold": true
+                    },
+                    "alert-title": {
+                        "color": "#ff7b72",
+                        "background-color": "#58a6ff",
+                        "bold": true
+                    },
+                    "subtitle": {
+                        "color": "#0d1117",
+                        "background-color": "#39c5cf",
+                        "bold": true
+                    },
+                    "info": {
+                        "color": "#b1bac4",
+                        "background-color": "#161a20"
+                    },
+                    "title-hotkey": {
+                        "color": "#0d1117",
+                        "background-color": "#58a6ff",
+                        "underline": true
+                    },
+                    "hotkey": {
+                        "color": "#e6edf3",
+                        "underline": true
+                    },
+                    "text": {
+                        "color": "#e6edf3",
+                        "background-color": "#1d2127"
+                    },
+                    "warn": {
+                        "color": "#d29922",
+                        "background-color": "#1d2127"
+                    },
+                    "alert": {
+                        "color": "#ff7b72",
+                        "background-color": "#1d2127"
+                    },
+                    "active": {
+                        "color": "#3fb950",
+                        "background-color": "#1d2127"
+                    },
+                    "inactive": {
+                        "color": "#6e7681",
+                        "background-color": "#161a20"
+                    },
+                    "inactive-warn": {
+                        "color": "#d29922",
+                        "background-color": "#161a20"
+                    },
+                    "inactive-alert": {
+                        "color": "#ff7b72",
+                        "background-color": "#161a20"
+                    },
+                    "suggestion": {
+                        "color": "#6e7681"
+                    }
+                },
+                "log-level-styles": {
+                    "warning": {
+                        "color": "#d29922"
+                    },
+                    "error": {
+                        "color": "#ff7b72"
+                    },
+                    "critical": {
+                        "color": "#ff7b72",
+                        "bold": true
+                    },
+                    "fatal": {
+                        "color": "#ff7b72",
+                        "bold": true
+                    }
+                }
+            }
+        },
+        "theme": "merino_dark"
+    }
+}
